@@ -47,7 +47,7 @@
 ---
 
 ## Phase 4 — Real-Time WebSockets & Hardened BullMQ Jobs
-- **4.1 Persistent Notifications & WebSocket Gateway:** `Socket.io` + `@socket.io/redis-adapter`, JWT handshake auth, tenant/role Rooms (`org:{orgId}:managers`, `user:{userId}`), idempotent `NotificationConsumer` (`@@unique([eventId, recipientId])`), and `/api/v1/notifications` read endpoints.
+- **4.1 Persistent Notifications & WebSocket Gateway:** `Socket.io` + `@socket.io/redis-adapter`, JWT handshake auth, tenant/role Rooms (`org:{orgId}:managers`, `user:{userId}:org:{orgId}`), idempotent `NotificationConsumer` (`@@unique([eventId, recipientId])`), and `/api/v1/notifications` read endpoints.
 - **4.2 Hardened BullMQ Infrastructure:** Queue setup on `noeviction` Redis + graceful `SIGTERM` `worker.close()` + `AsyncJobRecord` lifecycle tracking.
 - **4.3 PDF Monthly Report & Bulk CSV Import Workers:** Sandboxed/isolated BullMQ processors for generating monthly PDF reports (uploaded to MinIO + Presigned download URL + Outbox `job.completed` notification) and row-validated CSV ledger imports.
 - **Definition of Done (Phase 4):** Real-time WebSocket test confirms manager room receives live `expense.submitted` and `expense.approved` events; PDF report job produces valid downloadable PDF; CSV import reports exact valid/invalid row counts.
