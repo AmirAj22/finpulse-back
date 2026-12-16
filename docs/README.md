@@ -36,3 +36,9 @@ Do not deviate from these settled decisions without an explicit ADR superseding 
 - [`003-financial-locking-ledger.md`](./adr/003-financial-locking-ledger.md) — Integer Cents, Financial Locking & Immutable Ledger
 - [`004-dual-mode-auth-rotation.md`](./adr/004-dual-mode-auth-rotation.md) — Dual-Mode Hybrid Auth & Refresh Token Rotation
 - [`005-realtime-ws-vs-ai-sse.md`](./adr/005-realtime-ws-vs-ai-sse.md) — Socket.io + Redis for Realtime Events vs. SSE for AI Streaming
+
+---
+
+## Personal Study Syllabus (`docs/learning/`)
+
+> **Agent Notice:** `docs/learning/` is **Human Study Only** — coding agents MUST ignore it during code generation to avoid context bloat.
